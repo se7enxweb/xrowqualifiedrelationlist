@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/xrowqualifiedrelationlist",
+    "description": "Relates source object to other objects with is qualified relation.",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/xrowqualifiedrelationlist",
+    "authors": [
+        {
+            "name": "xrowgmbh",
+            "homepage": "https://github.com/xrowgmbh",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/xrowqualifiedrelationlist/issues",
+        "source": "https://github.com/se7enxweb/xrowqualifiedrelationlist"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "xrowqualifiedrelationlist",
+        "exponential-extension-name": "xrowqualifiedrelationlist",
+        "ezpublish-legacy-extension-name": "xrowqualifiedrelationlist"
+    }
+}
